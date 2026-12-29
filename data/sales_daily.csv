@@ -1,0 +1,541 @@
+date,item,qty
+2026-07-02,Indomie Goreng,4
+2026-07-03,Indomie Goreng,3
+2026-07-04,Indomie Goreng,8
+2026-07-05,Indomie Goreng,7
+2026-07-06,Indomie Goreng,5
+2026-07-07,Indomie Goreng,4
+2026-07-08,Indomie Goreng,0
+2026-07-09,Indomie Goreng,5
+2026-07-10,Indomie Goreng,7
+2026-07-11,Indomie Goreng,5
+2026-07-12,Indomie Goreng,8
+2026-07-13,Indomie Goreng,4
+2026-07-14,Indomie Goreng,4
+2026-07-15,Indomie Goreng,6
+2026-07-16,Indomie Goreng,2
+2026-07-17,Indomie Goreng,4
+2026-07-18,Indomie Goreng,8
+2026-07-19,Indomie Goreng,4
+2026-07-20,Indomie Goreng,3
+2026-07-21,Indomie Goreng,4
+2026-07-22,Indomie Goreng,4
+2026-07-23,Indomie Goreng,3
+2026-07-24,Indomie Goreng,3
+2026-07-25,Indomie Goreng,4
+2026-07-26,Indomie Goreng,9
+2026-07-27,Indomie Goreng,10
+2026-07-28,Indomie Goreng,4
+2026-07-29,Indomie Goreng,4
+2026-07-30,Indomie Goreng,4
+2026-07-31,Indomie Goreng,2
+2026-08-01,Indomie Goreng,7
+2026-08-02,Indomie Goreng,7
+2026-08-03,Indomie Goreng,2
+2026-08-04,Indomie Goreng,6
+2026-08-05,Indomie Goreng,7
+2026-08-06,Indomie Goreng,5
+2026-08-07,Indomie Goreng,2
+2026-08-08,Indomie Goreng,5
+2026-08-09,Indomie Goreng,2
+2026-08-10,Indomie Goreng,1
+2026-08-11,Indomie Goreng,6
+2026-08-12,Indomie Goreng,4
+2026-08-13,Indomie Goreng,3
+2026-08-14,Indomie Goreng,8
+2026-08-15,Indomie Goreng,7
+2026-08-16,Indomie Goreng,6
+2026-08-17,Indomie Goreng,8
+2026-08-18,Indomie Goreng,4
+2026-08-19,Indomie Goreng,2
+2026-08-20,Indomie Goreng,7
+2026-08-21,Indomie Goreng,2
+2026-08-22,Indomie Goreng,9
+2026-08-23,Indomie Goreng,10
+2026-08-24,Indomie Goreng,8
+2026-08-25,Indomie Goreng,5
+2026-08-26,Indomie Goreng,1
+2026-08-27,Indomie Goreng,6
+2026-08-28,Indomie Goreng,7
+2026-08-29,Indomie Goreng,4
+2026-08-30,Indomie Goreng,3
+2026-08-31,Indomie Goreng,4
+2026-09-01,Indomie Goreng,5
+2026-09-02,Indomie Goreng,6
+2026-09-03,Indomie Goreng,5
+2026-09-04,Indomie Goreng,3
+2026-09-05,Indomie Goreng,11
+2026-09-06,Indomie Goreng,5
+2026-09-07,Indomie Goreng,5
+2026-09-08,Indomie Goreng,2
+2026-09-09,Indomie Goreng,8
+2026-09-10,Indomie Goreng,8
+2026-09-11,Indomie Goreng,2
+2026-09-12,Indomie Goreng,4
+2026-09-13,Indomie Goreng,4
+2026-09-14,Indomie Goreng,5
+2026-09-15,Indomie Goreng,3
+2026-09-16,Indomie Goreng,5
+2026-09-17,Indomie Goreng,4
+2026-09-18,Indomie Goreng,3
+2026-09-19,Indomie Goreng,5
+2026-09-20,Indomie Goreng,8
+2026-09-21,Indomie Goreng,10
+2026-09-22,Indomie Goreng,5
+2026-09-23,Indomie Goreng,7
+2026-09-24,Indomie Goreng,9
+2026-09-25,Indomie Goreng,8
+2026-09-26,Indomie Goreng,12
+2026-09-27,Indomie Goreng,8
+2026-09-28,Indomie Goreng,2
+2026-09-29,Indomie Goreng,2
+2026-09-30,Indomie Goreng,6
+2026-10-01,Indomie Goreng,3
+2026-10-02,Indomie Goreng,6
+2026-10-03,Indomie Goreng,7
+2026-10-04,Indomie Goreng,6
+2026-10-05,Indomie Goreng,6
+2026-10-06,Indomie Goreng,4
+2026-10-07,Indomie Goreng,10
+2026-10-08,Indomie Goreng,5
+2026-10-09,Indomie Goreng,2
+2026-10-10,Indomie Goreng,4
+2026-10-11,Indomie Goreng,5
+2026-10-12,Indomie Goreng,0
+2026-10-13,Indomie Goreng,1
+2026-10-14,Indomie Goreng,6
+2026-10-15,Indomie Goreng,5
+2026-10-16,Indomie Goreng,2
+2026-10-17,Indomie Goreng,3
+2026-10-18,Indomie Goreng,5
+2026-10-19,Indomie Goreng,6
+2026-10-20,Indomie Goreng,7
+2026-10-21,Indomie Goreng,1
+2026-10-22,Indomie Goreng,1
+2026-10-23,Indomie Goreng,6
+2026-10-24,Indomie Goreng,3
+2026-10-25,Indomie Goreng,21
+2026-10-26,Indomie Goreng,3
+2026-10-27,Indomie Goreng,3
+2026-10-28,Indomie Goreng,7
+2026-10-29,Indomie Goreng,2
+2026-10-30,Indomie Goreng,4
+2026-10-31,Indomie Goreng,7
+2026-11-01,Indomie Goreng,11
+2026-11-02,Indomie Goreng,3
+2026-11-03,Indomie Goreng,8
+2026-11-04,Indomie Goreng,3
+2026-11-05,Indomie Goreng,4
+2026-11-06,Indomie Goreng,3
+2026-11-07,Indomie Goreng,6
+2026-11-08,Indomie Goreng,10
+2026-11-09,Indomie Goreng,5
+2026-11-10,Indomie Goreng,7
+2026-11-11,Indomie Goreng,3
+2026-11-12,Indomie Goreng,4
+2026-11-13,Indomie Goreng,5
+2026-11-14,Indomie Goreng,8
+2026-11-15,Indomie Goreng,6
+2026-11-16,Indomie Goreng,6
+2026-11-17,Indomie Goreng,6
+2026-11-18,Indomie Goreng,8
+2026-11-19,Indomie Goreng,3
+2026-11-20,Indomie Goreng,8
+2026-11-21,Indomie Goreng,9
+2026-11-22,Indomie Goreng,12
+2026-11-23,Indomie Goreng,3
+2026-11-24,Indomie Goreng,1
+2026-11-25,Indomie Goreng,5
+2026-11-26,Indomie Goreng,8
+2026-11-27,Indomie Goreng,4
+2026-11-28,Indomie Goreng,16
+2026-11-29,Indomie Goreng,8
+2026-11-30,Indomie Goreng,2
+2026-12-01,Indomie Goreng,5
+2026-12-02,Indomie Goreng,6
+2026-12-03,Indomie Goreng,6
+2026-12-04,Indomie Goreng,7
+2026-12-05,Indomie Goreng,10
+2026-12-06,Indomie Goreng,8
+2026-12-07,Indomie Goreng,1
+2026-12-08,Indomie Goreng,4
+2026-12-09,Indomie Goreng,7
+2026-12-10,Indomie Goreng,5
+2026-12-11,Indomie Goreng,2
+2026-12-12,Indomie Goreng,11
+2026-12-13,Indomie Goreng,7
+2026-12-14,Indomie Goreng,7
+2026-12-15,Indomie Goreng,4
+2026-12-16,Indomie Goreng,7
+2026-12-17,Indomie Goreng,4
+2026-12-18,Indomie Goreng,4
+2026-12-19,Indomie Goreng,7
+2026-12-20,Indomie Goreng,8
+2026-12-21,Indomie Goreng,8
+2026-12-22,Indomie Goreng,4
+2026-12-23,Indomie Goreng,9
+2026-12-24,Indomie Goreng,6
+2026-12-25,Indomie Goreng,4
+2026-12-26,Indomie Goreng,10
+2026-12-27,Indomie Goreng,7
+2026-12-28,Indomie Goreng,5
+2026-07-02,Beras 5kg,9
+2026-07-03,Beras 5kg,11
+2026-07-04,Beras 5kg,16
+2026-07-05,Beras 5kg,17
+2026-07-06,Beras 5kg,11
+2026-07-07,Beras 5kg,16
+2026-07-08,Beras 5kg,17
+2026-07-09,Beras 5kg,12
+2026-07-10,Beras 5kg,14
+2026-07-11,Beras 5kg,16
+2026-07-12,Beras 5kg,12
+2026-07-13,Beras 5kg,20
+2026-07-14,Beras 5kg,24
+2026-07-15,Beras 5kg,17
+2026-07-16,Beras 5kg,12
+2026-07-17,Beras 5kg,16
+2026-07-18,Beras 5kg,21
+2026-07-19,Beras 5kg,23
+2026-07-20,Beras 5kg,12
+2026-07-21,Beras 5kg,10
+2026-07-22,Beras 5kg,22
+2026-07-23,Beras 5kg,20
+2026-07-24,Beras 5kg,13
+2026-07-25,Beras 5kg,16
+2026-07-26,Beras 5kg,14
+2026-07-27,Beras 5kg,12
+2026-07-28,Beras 5kg,9
+2026-07-29,Beras 5kg,5
+2026-07-30,Beras 5kg,9
+2026-07-31,Beras 5kg,13
+2026-08-01,Beras 5kg,20
+2026-08-02,Beras 5kg,25
+2026-08-03,Beras 5kg,9
+2026-08-04,Beras 5kg,11
+2026-08-05,Beras 5kg,9
+2026-08-06,Beras 5kg,14
+2026-08-07,Beras 5kg,15
+2026-08-08,Beras 5kg,12
+2026-08-09,Beras 5kg,17
+2026-08-10,Beras 5kg,12
+2026-08-11,Beras 5kg,14
+2026-08-12,Beras 5kg,12
+2026-08-13,Beras 5kg,14
+2026-08-14,Beras 5kg,14
+2026-08-15,Beras 5kg,14
+2026-08-16,Beras 5kg,27
+2026-08-17,Beras 5kg,16
+2026-08-18,Beras 5kg,12
+2026-08-19,Beras 5kg,8
+2026-08-20,Beras 5kg,10
+2026-08-21,Beras 5kg,8
+2026-08-22,Beras 5kg,17
+2026-08-23,Beras 5kg,19
+2026-08-24,Beras 5kg,12
+2026-08-25,Beras 5kg,11
+2026-08-26,Beras 5kg,15
+2026-08-27,Beras 5kg,16
+2026-08-28,Beras 5kg,10
+2026-08-29,Beras 5kg,16
+2026-08-30,Beras 5kg,20
+2026-08-31,Beras 5kg,8
+2026-09-01,Beras 5kg,11
+2026-09-02,Beras 5kg,19
+2026-09-03,Beras 5kg,12
+2026-09-04,Beras 5kg,25
+2026-09-05,Beras 5kg,17
+2026-09-06,Beras 5kg,11
+2026-09-07,Beras 5kg,11
+2026-09-08,Beras 5kg,11
+2026-09-09,Beras 5kg,9
+2026-09-10,Beras 5kg,21
+2026-09-11,Beras 5kg,15
+2026-09-12,Beras 5kg,21
+2026-09-13,Beras 5kg,11
+2026-09-14,Beras 5kg,10
+2026-09-15,Beras 5kg,10
+2026-09-16,Beras 5kg,10
+2026-09-17,Beras 5kg,12
+2026-09-18,Beras 5kg,9
+2026-09-19,Beras 5kg,10
+2026-09-20,Beras 5kg,15
+2026-09-21,Beras 5kg,12
+2026-09-22,Beras 5kg,14
+2026-09-23,Beras 5kg,12
+2026-09-24,Beras 5kg,10
+2026-09-25,Beras 5kg,7
+2026-09-26,Beras 5kg,13
+2026-09-27,Beras 5kg,21
+2026-09-28,Beras 5kg,10
+2026-09-29,Beras 5kg,12
+2026-09-30,Beras 5kg,12
+2026-10-01,Beras 5kg,15
+2026-10-02,Beras 5kg,17
+2026-10-03,Beras 5kg,22
+2026-10-04,Beras 5kg,20
+2026-10-05,Beras 5kg,20
+2026-10-06,Beras 5kg,18
+2026-10-07,Beras 5kg,11
+2026-10-08,Beras 5kg,13
+2026-10-09,Beras 5kg,12
+2026-10-10,Beras 5kg,14
+2026-10-11,Beras 5kg,17
+2026-10-12,Beras 5kg,22
+2026-10-13,Beras 5kg,15
+2026-10-14,Beras 5kg,7
+2026-10-15,Beras 5kg,11
+2026-10-16,Beras 5kg,11
+2026-10-17,Beras 5kg,18
+2026-10-18,Beras 5kg,20
+2026-10-19,Beras 5kg,6
+2026-10-20,Beras 5kg,21
+2026-10-21,Beras 5kg,10
+2026-10-22,Beras 5kg,10
+2026-10-23,Beras 5kg,39
+2026-10-24,Beras 5kg,20
+2026-10-25,Beras 5kg,17
+2026-10-26,Beras 5kg,18
+2026-10-27,Beras 5kg,14
+2026-10-28,Beras 5kg,11
+2026-10-29,Beras 5kg,7
+2026-10-30,Beras 5kg,14
+2026-10-31,Beras 5kg,23
+2026-11-01,Beras 5kg,20
+2026-11-02,Beras 5kg,13
+2026-11-03,Beras 5kg,10
+2026-11-04,Beras 5kg,18
+2026-11-05,Beras 5kg,18
+2026-11-06,Beras 5kg,11
+2026-11-07,Beras 5kg,24
+2026-11-08,Beras 5kg,15
+2026-11-09,Beras 5kg,15
+2026-11-10,Beras 5kg,16
+2026-11-11,Beras 5kg,7
+2026-11-12,Beras 5kg,7
+2026-11-13,Beras 5kg,16
+2026-11-14,Beras 5kg,18
+2026-11-15,Beras 5kg,17
+2026-11-16,Beras 5kg,13
+2026-11-17,Beras 5kg,16
+2026-11-18,Beras 5kg,13
+2026-11-19,Beras 5kg,13
+2026-11-20,Beras 5kg,8
+2026-11-21,Beras 5kg,21
+2026-11-22,Beras 5kg,18
+2026-11-23,Beras 5kg,9
+2026-11-24,Beras 5kg,15
+2026-11-25,Beras 5kg,13
+2026-11-26,Beras 5kg,11
+2026-11-27,Beras 5kg,15
+2026-11-28,Beras 5kg,13
+2026-11-29,Beras 5kg,15
+2026-11-30,Beras 5kg,17
+2026-12-01,Beras 5kg,14
+2026-12-02,Beras 5kg,15
+2026-12-03,Beras 5kg,12
+2026-12-04,Beras 5kg,10
+2026-12-05,Beras 5kg,14
+2026-12-06,Beras 5kg,13
+2026-12-07,Beras 5kg,6
+2026-12-08,Beras 5kg,9
+2026-12-09,Beras 5kg,13
+2026-12-10,Beras 5kg,19
+2026-12-11,Beras 5kg,19
+2026-12-12,Beras 5kg,14
+2026-12-13,Beras 5kg,18
+2026-12-14,Beras 5kg,12
+2026-12-15,Beras 5kg,12
+2026-12-16,Beras 5kg,26
+2026-12-17,Beras 5kg,16
+2026-12-18,Beras 5kg,15
+2026-12-19,Beras 5kg,14
+2026-12-20,Beras 5kg,25
+2026-12-21,Beras 5kg,22
+2026-12-22,Beras 5kg,15
+2026-12-23,Beras 5kg,14
+2026-12-24,Beras 5kg,18
+2026-12-25,Beras 5kg,12
+2026-12-26,Beras 5kg,16
+2026-12-27,Beras 5kg,17
+2026-12-28,Beras 5kg,12
+2026-07-02,Minyak Goreng 1L,5
+2026-07-03,Minyak Goreng 1L,10
+2026-07-04,Minyak Goreng 1L,5
+2026-07-05,Minyak Goreng 1L,6
+2026-07-06,Minyak Goreng 1L,1
+2026-07-07,Minyak Goreng 1L,6
+2026-07-08,Minyak Goreng 1L,5
+2026-07-09,Minyak Goreng 1L,7
+2026-07-10,Minyak Goreng 1L,3
+2026-07-11,Minyak Goreng 1L,8
+2026-07-12,Minyak Goreng 1L,9
+2026-07-13,Minyak Goreng 1L,5
+2026-07-14,Minyak Goreng 1L,5
+2026-07-15,Minyak Goreng 1L,8
+2026-07-16,Minyak Goreng 1L,5
+2026-07-17,Minyak Goreng 1L,7
+2026-07-18,Minyak Goreng 1L,3
+2026-07-19,Minyak Goreng 1L,4
+2026-07-20,Minyak Goreng 1L,4
+2026-07-21,Minyak Goreng 1L,13
+2026-07-22,Minyak Goreng 1L,5
+2026-07-23,Minyak Goreng 1L,6
+2026-07-24,Minyak Goreng 1L,7
+2026-07-25,Minyak Goreng 1L,8
+2026-07-26,Minyak Goreng 1L,10
+2026-07-27,Minyak Goreng 1L,4
+2026-07-28,Minyak Goreng 1L,6
+2026-07-29,Minyak Goreng 1L,7
+2026-07-30,Minyak Goreng 1L,5
+2026-07-31,Minyak Goreng 1L,5
+2026-08-01,Minyak Goreng 1L,9
+2026-08-02,Minyak Goreng 1L,5
+2026-08-03,Minyak Goreng 1L,11
+2026-08-04,Minyak Goreng 1L,6
+2026-08-05,Minyak Goreng 1L,9
+2026-08-06,Minyak Goreng 1L,6
+2026-08-07,Minyak Goreng 1L,7
+2026-08-08,Minyak Goreng 1L,2
+2026-08-09,Minyak Goreng 1L,12
+2026-08-10,Minyak Goreng 1L,6
+2026-08-11,Minyak Goreng 1L,5
+2026-08-12,Minyak Goreng 1L,8
+2026-08-13,Minyak Goreng 1L,2
+2026-08-14,Minyak Goreng 1L,5
+2026-08-15,Minyak Goreng 1L,14
+2026-08-16,Minyak Goreng 1L,11
+2026-08-17,Minyak Goreng 1L,6
+2026-08-18,Minyak Goreng 1L,6
+2026-08-19,Minyak Goreng 1L,16
+2026-08-20,Minyak Goreng 1L,5
+2026-08-21,Minyak Goreng 1L,9
+2026-08-22,Minyak Goreng 1L,9
+2026-08-23,Minyak Goreng 1L,6
+2026-08-24,Minyak Goreng 1L,13
+2026-08-25,Minyak Goreng 1L,6
+2026-08-26,Minyak Goreng 1L,8
+2026-08-27,Minyak Goreng 1L,8
+2026-08-28,Minyak Goreng 1L,5
+2026-08-29,Minyak Goreng 1L,10
+2026-08-30,Minyak Goreng 1L,10
+2026-08-31,Minyak Goreng 1L,9
+2026-09-01,Minyak Goreng 1L,4
+2026-09-02,Minyak Goreng 1L,6
+2026-09-03,Minyak Goreng 1L,8
+2026-09-04,Minyak Goreng 1L,3
+2026-09-05,Minyak Goreng 1L,9
+2026-09-06,Minyak Goreng 1L,6
+2026-09-07,Minyak Goreng 1L,6
+2026-09-08,Minyak Goreng 1L,8
+2026-09-09,Minyak Goreng 1L,4
+2026-09-10,Minyak Goreng 1L,13
+2026-09-11,Minyak Goreng 1L,8
+2026-09-12,Minyak Goreng 1L,9
+2026-09-13,Minyak Goreng 1L,16
+2026-09-14,Minyak Goreng 1L,4
+2026-09-15,Minyak Goreng 1L,9
+2026-09-16,Minyak Goreng 1L,14
+2026-09-17,Minyak Goreng 1L,7
+2026-09-18,Minyak Goreng 1L,10
+2026-09-19,Minyak Goreng 1L,14
+2026-09-20,Minyak Goreng 1L,11
+2026-09-21,Minyak Goreng 1L,6
+2026-09-22,Minyak Goreng 1L,4
+2026-09-23,Minyak Goreng 1L,6
+2026-09-24,Minyak Goreng 1L,7
+2026-09-25,Minyak Goreng 1L,7
+2026-09-26,Minyak Goreng 1L,13
+2026-09-27,Minyak Goreng 1L,13
+2026-09-28,Minyak Goreng 1L,4
+2026-09-29,Minyak Goreng 1L,11
+2026-09-30,Minyak Goreng 1L,6
+2026-10-01,Minyak Goreng 1L,4
+2026-10-02,Minyak Goreng 1L,2
+2026-10-03,Minyak Goreng 1L,13
+2026-10-04,Minyak Goreng 1L,11
+2026-10-05,Minyak Goreng 1L,6
+2026-10-06,Minyak Goreng 1L,10
+2026-10-07,Minyak Goreng 1L,5
+2026-10-08,Minyak Goreng 1L,2
+2026-10-09,Minyak Goreng 1L,3
+2026-10-10,Minyak Goreng 1L,5
+2026-10-11,Minyak Goreng 1L,9
+2026-10-12,Minyak Goreng 1L,8
+2026-10-13,Minyak Goreng 1L,7
+2026-10-14,Minyak Goreng 1L,3
+2026-10-15,Minyak Goreng 1L,8
+2026-10-16,Minyak Goreng 1L,6
+2026-10-17,Minyak Goreng 1L,11
+2026-10-18,Minyak Goreng 1L,8
+2026-10-19,Minyak Goreng 1L,6
+2026-10-20,Minyak Goreng 1L,10
+2026-10-21,Minyak Goreng 1L,3
+2026-10-22,Minyak Goreng 1L,10
+2026-10-23,Minyak Goreng 1L,6
+2026-10-24,Minyak Goreng 1L,12
+2026-10-25,Minyak Goreng 1L,9
+2026-10-26,Minyak Goreng 1L,4
+2026-10-27,Minyak Goreng 1L,11
+2026-10-28,Minyak Goreng 1L,8
+2026-10-29,Minyak Goreng 1L,7
+2026-10-30,Minyak Goreng 1L,9
+2026-10-31,Minyak Goreng 1L,8
+2026-11-01,Minyak Goreng 1L,10
+2026-11-02,Minyak Goreng 1L,9
+2026-11-03,Minyak Goreng 1L,8
+2026-11-04,Minyak Goreng 1L,5
+2026-11-05,Minyak Goreng 1L,7
+2026-11-06,Minyak Goreng 1L,7
+2026-11-07,Minyak Goreng 1L,11
+2026-11-08,Minyak Goreng 1L,14
+2026-11-09,Minyak Goreng 1L,16
+2026-11-10,Minyak Goreng 1L,3
+2026-11-11,Minyak Goreng 1L,8
+2026-11-12,Minyak Goreng 1L,9
+2026-11-13,Minyak Goreng 1L,5
+2026-11-14,Minyak Goreng 1L,14
+2026-11-15,Minyak Goreng 1L,7
+2026-11-16,Minyak Goreng 1L,10
+2026-11-17,Minyak Goreng 1L,2
+2026-11-18,Minyak Goreng 1L,7
+2026-11-19,Minyak Goreng 1L,12
+2026-11-20,Minyak Goreng 1L,10
+2026-11-21,Minyak Goreng 1L,5
+2026-11-22,Minyak Goreng 1L,18
+2026-11-23,Minyak Goreng 1L,10
+2026-11-24,Minyak Goreng 1L,5
+2026-11-25,Minyak Goreng 1L,4
+2026-11-26,Minyak Goreng 1L,9
+2026-11-27,Minyak Goreng 1L,6
+2026-11-28,Minyak Goreng 1L,5
+2026-11-29,Minyak Goreng 1L,12
+2026-11-30,Minyak Goreng 1L,10
+2026-12-01,Minyak Goreng 1L,5
+2026-12-02,Minyak Goreng 1L,16
+2026-12-03,Minyak Goreng 1L,6
+2026-12-04,Minyak Goreng 1L,7
+2026-12-05,Minyak Goreng 1L,11
+2026-12-06,Minyak Goreng 1L,8
+2026-12-07,Minyak Goreng 1L,8
+2026-12-08,Minyak Goreng 1L,7
+2026-12-09,Minyak Goreng 1L,10
+2026-12-10,Minyak Goreng 1L,6
+2026-12-11,Minyak Goreng 1L,3
+2026-12-12,Minyak Goreng 1L,16
+2026-12-13,Minyak Goreng 1L,13
+2026-12-14,Minyak Goreng 1L,5
+2026-12-15,Minyak Goreng 1L,5
+2026-12-16,Minyak Goreng 1L,9
+2026-12-17,Minyak Goreng 1L,5
+2026-12-18,Minyak Goreng 1L,9
+2026-12-19,Minyak Goreng 1L,8
+2026-12-20,Minyak Goreng 1L,9
+2026-12-21,Minyak Goreng 1L,17
+2026-12-22,Minyak Goreng 1L,9
+2026-12-23,Minyak Goreng 1L,22
+2026-12-24,Minyak Goreng 1L,6
+2026-12-25,Minyak Goreng 1L,14
+2026-12-26,Minyak Goreng 1L,13
+2026-12-27,Minyak Goreng 1L,13
+2026-12-28,Minyak Goreng 1L,4
